@@ -1,1 +1,1 @@
-FieldLily is a resource-sharing app for improving habits.
+FieldLily is a resource-sharing app for improving habits. We focus on providing functional suggestions for users that want to work on changing their lives.
