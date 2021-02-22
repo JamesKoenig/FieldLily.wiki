@@ -19,4 +19,4 @@
 + tending to your habit causes your lily flower or pond to be visibly more healthy
 
 ### MVP 6: Chrome extension
-+ a chrome extension that allows users to 'plant' resources in their lily-field 
++ a chrome extension that allows users to 'plant' resources in their lily-field without having to go to the website itself
