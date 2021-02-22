@@ -1,1 +1,1 @@
-FieldLily is a resource-sharing app for improving habits. We focus on providing functional suggestions for users that want to work on changing their lives.
+FieldLily is a resource-sharing app for improving habits. We focus on providing functional suggestions for users that want to work on changing their lives. Our name comes from Matthew 6:28, a verse that describes the lilies of the field growing without toil. It is this effortless second nature that we hope to help our users cultivate.
